@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,,,,
-T02,Missing or empty input,,,,
-T03,Constraint violation,,,,
+T01,Normal input,out_y=1 (for reset=0 enable=1 input_a=1 input_b=1),out_y=1,Pass,Verified in simulation log (Screenshot 2026-12-18 190018.png - case T08)
+T02,Missing or empty input,out_y=x (propagates unknown X without silent substitution when input_b=X),out_y=x,Pass,Verified in simulation log (Screenshot 2026-12-18 190018.png - case MISS)
+T03,Constraint violation,out_y=0 (active-high reset=1 overrides enable=1 and forces output 0),out_y=0,Pass,Verified in simulation log (Screenshot 2026-12-18 190018.png - case T16)
